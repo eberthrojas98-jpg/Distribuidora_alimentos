@@ -48,3 +48,7 @@ Después, abre el flujo de uipath (su desarrollo esta explicado aqui [README_UIP
 ## Limitaciones
 - Pensado para una sola ejecución a la vez.
 - Al reprocesar pedidos ya registrados, el reporte los marca como ya procesados.
+## Demostración
+
+https://github.com/user-attachments/assets/5600be92-44cf-4fa1-9ac2-ab21a3fac250
+
